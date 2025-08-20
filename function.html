@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //rest operater
+        function fun(...input){
+            let sum = 0;
+            for(let i of input){
+                sum +=i;
+            }  
+        return sum;
+          }
+          console.log(fun(1,2));
+          console.log(fun(1,2,3,));
+          console.log(fun(1,2,3,4,5));
+          //spread operater
+          let  a = [10,20];
+          let  b =[...a,30,40];
+          console.log(a);
+          console.log(b);
+          //for in loop=>
+          const car = {
+             name: "Toyota",
+            model: "Corolla",
+            year: 2020
+            };
+            //for each => Runs a function on each element
+            for (let key in car) {
+                 console.log(`${key}: ${car[key]}`);
+                }
+                const item= [1,12,34];
+                const squreofitem = [];
+                item.forEach(function(item){
+                    squreofitem.push(item*item)
+                });
+                console.log(squreofitem);
+                //map => create new array by transforming each element
+                let num =[1,2,3];
+                let squre= num.map (n => n*n)
+                console.log(squre);
+                //fillter => return a new array which pass the condition 
+                let numb = [5, 10, 15, 20];
+                let big = numb.filter(n => n ===10);
+                console.log(big)
+                //reduce => into a single value
+                const g=[2,4,6];
+                const sum = a.reduce((acc, x) => acc + x, 0);
+                console.log(sum);
+                //find => find the element that match the condition
+                let n=[16,9,45];
+                let greater= n.find(n=>n>20)
+                console.log(greater);
+                //some=> return true if atleast one is match
+                let nums = [3, 6, 8];
+                let hasEven = nums.some(n => n % 2 === 0);
+                console.log(hasEven); 
+                //every=> true only when all element match 
+                let c= [2,4,6,8,9];
+                let alleven=c.every(c => c % 2 === 0 )
+                console.log(alleven);
+
+  
+             </script>
+</body>
+</html>
